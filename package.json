@@ -1,0 +1,29 @@
+{
+  "name": "ocado-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Ocado grocery shopping via Playwright browser automation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mattydsmith/ocado-mcp.git"
+  },
+  "keywords": ["mcp", "ocado", "grocery"],
+  "author": "mattydsmith",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mattydsmith/ocado-mcp/issues"
+  },
+  "homepage": "https://github.com/mattydsmith/ocado-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@types/node": "^25.5.0",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.3"
+  }
+}
